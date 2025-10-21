@@ -1,0 +1,18 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/booking/index",
+    "pages/order/index",
+    "pages/stores/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "YU7",
+    "navigationBarBackgroundColor": "#111418",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#0B0D0F",
+    "backgroundTextStyle": "light",
+    "enablePullDownRefresh": false
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

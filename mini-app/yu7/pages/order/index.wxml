@@ -1,0 +1,18 @@
+<view class="container stack">
+  <view class="card">
+    <view class="card-title">我的订单</view>
+    <view class="card-subtitle">以下为最近一次预约（本地示例）</view>
+  </view>
+
+  <view class="card">
+    <view wx:if="{{order}}">
+      <view class="row"><text class="text-muted">订单号：</text><text>{{order.id}}</text></view>
+      <view class="row"><text class="text-muted">状态：</text><text class="text-success">{{order.status}}</text></view>
+    </view>
+    <view wx:else class="text-muted">暂无订单</view>
+  </view>
+
+  <navigator url="/pages/home/index" open-type="redirect">
+    <button class="btn mt-24">返回首页</button>
+  </navigator>
+</view>

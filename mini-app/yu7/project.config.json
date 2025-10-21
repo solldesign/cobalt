@@ -1,0 +1,17 @@
+{
+  "miniprogramRoot": "./",
+  "appid": "touristappid",
+  "projectname": "XIBOMI YU7",
+  "compileType": "miniprogram",
+  "libVersion": "latest",
+  "setting": {
+    "es6": true,
+    "enhance": true,
+    "minifyJS": true,
+    "minifyWXML": true,
+    "minifyWXSS": true,
+    "uglifyFileName": true,
+    "urlCheck": false
+  },
+  "condition": {}
+}
