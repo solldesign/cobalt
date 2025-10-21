@@ -1,0 +1,27 @@
+<view class="container stack">
+  <view class="card">
+    <view class="card-title">门店查询</view>
+    <view class="card-subtitle">附近门店（演示）</view>
+  </view>
+
+  <view class="card stack">
+    <view class="row">
+      <view class="rounded bg-elevated p-16 border" style="flex:1">
+        <view class="semibold">YU7 总店</view>
+        <view class="text-sm text-muted">上海·浦东新区</view>
+      </view>
+      <button class="btn" bindtap="onSetRecent">设为常用</button>
+    </view>
+    <view class="row">
+      <view class="rounded bg-elevated p-16 border" style="flex:1">
+        <view class="semibold">YU7 分店 A</view>
+        <view class="text-sm text-muted">北京·朝阳区</view>
+      </view>
+      <button class="btn" bindtap="onSetRecent">设为常用</button>
+    </view>
+  </view>
+
+  <navigator url="/pages/home/index" open-type="redirect">
+    <button class="btn mt-24">返回首页</button>
+  </navigator>
+</view>

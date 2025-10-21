@@ -1,0 +1,120 @@
+/* XIBOMI YU7 - Global Dark Theme */
+/*
+Design tokens (documentation)
+- Colors
+  bg:        #0B0D0F
+  surface:   #111418
+  elevated:  #171A1F
+  border:    #242A31
+  text:      #E5E7EB
+  text-2:    #A1A7AE
+  muted:     #6B7280
+  primary:   #22C55E
+  primary-6: #16A34A
+  accent:    #06B6D4
+  warning:   #F59E0B
+  danger:    #EF4444
+  success:   #22C55E
+- Typography
+  Font stack: -apple-system, "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif
+  Base font-size: 28rpx
+*/
+
+page {
+  background-color: #0B0D0F;
+  color: #E5E7EB;
+  font-family: -apple-system, "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+
+/* Layout helpers */
+.container {
+  padding: 32rpx;
+}
+.stack { /* vertical stack */
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+}
+.row { /* horizontal stack */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16rpx;
+}
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.spacer { height: 24rpx; }
+
+/* Surface helpers */
+.bg-base { background-color: #0B0D0F; }
+.bg-surface { background-color: #111418; }
+.bg-elevated { background-color: #171A1F; }
+.border { border-width: 1rpx; border-style: solid; border-color: #242A31; }
+.rounded { border-radius: 16rpx; }
+.shadow { box-shadow: 0 8rpx 20rpx rgba(0,0,0,0.35); }
+
+/* Text helpers */
+.text-primary { color: #22C55E; }
+.text-accent { color: #06B6D4; }
+.text-muted { color: #A1A7AE; }
+.text-danger { color: #EF4444; }
+.text-warning { color: #F59E0B; }
+.text-success { color: #22C55E; }
+
+.text-xs { font-size: 24rpx; }
+.text-sm { font-size: 26rpx; }
+.text-base { font-size: 28rpx; }
+.text-lg { font-size: 32rpx; }
+.text-xl { font-size: 36rpx; }
+.text-2xl { font-size: 40rpx; }
+.semibold { font-weight: 600; }
+.bold { font-weight: 700; }
+
+/* Buttons */
+.btn {
+  padding: 20rpx 28rpx;
+  border-radius: 14rpx;
+  border-width: 1rpx;
+  border-style: solid;
+  border-color: #242A31;
+  background-color: #171A1F;
+  color: #E5E7EB;
+}
+.btn-primary {
+  background-color: #22C55E;
+  border-color: #16A34A;
+  color: #0B0D0F;
+}
+.btn-outline {
+  background-color: transparent;
+  border-color: #242A31;
+  color: #E5E7EB;
+}
+.btn:active { opacity: 0.9; }
+
+/* Cards */
+.card {
+  background-color: #111418;
+  border: 1rpx solid #242A31;
+  border-radius: 16rpx;
+  padding: 24rpx;
+}
+.card-title { font-size: 32rpx; font-weight: 600; margin-bottom: 8rpx; }
+.card-subtitle { font-size: 26rpx; color: #A1A7AE; }
+
+/* Links */
+.link { color: #06B6D4; text-decoration: underline; }
+
+/* Utilities */
+.mt-16 { margin-top: 16rpx; }
+.mt-24 { margin-top: 24rpx; }
+.mt-32 { margin-top: 32rpx; }
+.mb-16 { margin-bottom: 16rpx; }
+.mb-24 { margin-bottom: 24rpx; }
+.mb-32 { margin-bottom: 32rpx; }
+.p-16 { padding: 16rpx; }
+.p-24 { padding: 24rpx; }
+.p-32 { padding: 32rpx; }

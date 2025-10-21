@@ -1,0 +1,24 @@
+<view class="container stack">
+  <view class="card">
+    <view class="card-title">欢迎来到 YU7</view>
+    <view class="card-subtitle">一站式预约与门店服务</view>
+  </view>
+
+  <view class="stack">
+    <navigator url="/pages/booking/index" open-type="navigate">
+      <button class="btn btn-primary bold text-base">立即预约</button>
+    </navigator>
+
+    <navigator url="/pages/order/index" open-type="navigate">
+      <button class="btn bold text-base">我的订单</button>
+    </navigator>
+
+    <navigator url="/pages/stores/index" open-type="navigate">
+      <button class="btn btn-outline bold text-base">查找门店</button>
+    </navigator>
+  </view>
+
+  <view class="card">
+    <view class="text-sm text-muted">提示：以上为演示入口。可在 app.json 中扩展 TabBar 或新增页面。</view>
+  </view>
+</view>

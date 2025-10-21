@@ -1,0 +1,18 @@
+<view class="container stack">
+  <view class="card">
+    <view class="card-title">预约中心</view>
+    <view class="card-subtitle">请选择服务与时间（演示）</view>
+  </view>
+
+  <view class="card">
+    <view class="text-sm text-muted">这里将展示实际的预约表单与可选时间段。</view>
+  </view>
+
+  <button class="btn btn-primary" bindtap="onConfirm">确认预约</button>
+
+  <view class="row">
+    <navigator url="/pages/home/index" open-type="redirect">
+      <button class="btn btn-outline">返回首页</button>
+    </navigator>
+  </view>
+</view>
