@@ -3,9 +3,9 @@ const constants = require('../../data/constants.js');
 
 Page({
   data: {
-    brand: app?.globalData?.brand || { name: 'YU7' },
-    overview: constants?.overview || null,
-    recommended: constants?.RECOMMENDED_CONFIG || null
+    brand: (app && app.globalData && app.globalData.brand) || { name: 'YU7' },
+    overview: (constants && constants.overview) || null,
+    recommended: (constants && constants.RECOMMENDED_CONFIG) || null
   },
 
   onLoad() {

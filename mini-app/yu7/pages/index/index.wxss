@@ -1,0 +1,39 @@
+/* Page layout */
+.page { padding-bottom: 200rpx; }
+.header { align-items: center; justify-content: space-between; }
+.brand-logo { width: 72rpx; height: 72rpx; border-radius: 12rpx; background: #171A1F; }
+.brand-name { margin-left: 12rpx; }
+.quick-links { margin-left: auto; max-width: 60%; }
+.chip { padding: 12rpx 16rpx; margin-right: 12rpx; background: #171A1F; color: #E5E7EB; border-radius: 24rpx; border: 1rpx solid #242A31; }
+
+/* Hero */
+.hero { position: relative; overflow: hidden; border-radius: 20rpx; }
+.hero-img { width: 100%; border-radius: 20rpx; }
+.hero-overlay { position: absolute; left:0; right:0; bottom:0; top:0; background: linear-gradient(180deg, rgba(11,13,15,0) 40%, rgba(11,13,15,0.9) 100%); }
+.hero-text { position: absolute; left: 24rpx; bottom: 24rpx; right: 24rpx; }
+
+/* Sections */
+.section { margin-top: 24rpx; }
+.section-title { font-size: 32rpx; font-weight: 600; margin-bottom: 12rpx; }
+.h-scroll { white-space: nowrap; }
+
+/* Trims */
+.trim-card { width: 420rpx; display: inline-flex; flex-direction: column; align-items: center; padding: 16rpx; margin-right: 16rpx; border: 1rpx solid #242A31; border-radius: 16rpx; background: #111418; }
+.trim-card.selected { border-color: #16A34A; box-shadow: 0 0 0 2rpx rgba(34,197,94,0.25) inset; }
+.trim-image { width: 100%; border-radius: 12rpx; }
+
+/* Options */
+.option-chip { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; width: 240rpx; padding: 16rpx; margin-right: 16rpx; border-radius: 16rpx; border: 1rpx solid #242A31; background: #111418; }
+.option-chip.on { border-color: #16A34A; }
+.option-icon { width: 72rpx; height: 72rpx; border-radius: 12rpx; background: #171A1F; margin-bottom: 8rpx; }
+
+/* Benefits */
+.benefit-item { padding: 20rpx; border: 1rpx solid #242A31; border-radius: 16rpx; background: #111418; }
+.benefit-icon { width: 48rpx; height: 48rpx; border-radius: 8rpx; background: #171A1F; }
+
+/* Highlights */
+.wrap { flex-wrap: wrap; }
+.highlight { width: 31%; min-width: 200rpx; margin-right: 2%; margin-bottom: 2%; padding: 16rpx; border: 1rpx solid #242A31; border-radius: 16rpx; background: #111418; }
+
+/* CTA bar */
+.cta-bar { position: fixed; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: space-between; gap: 16rpx; padding: 16rpx 24rpx; background: rgba(17,20,24,0.92); border-top: 1rpx solid #242A31; backdrop-filter: saturate(1.2) blur(12rpx); padding-bottom: calc(16rpx + constant(safe-area-inset-bottom)); padding-bottom: calc(16rpx + env(safe-area-inset-bottom)); }
