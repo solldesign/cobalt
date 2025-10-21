@@ -17,7 +17,7 @@
     </block>
   </view>
 
-  <navigator url="/pages/home/index" open-type="redirect">
+  <navigator url="/pages/index/index" open-type="redirect">
     <button class="btn mt-24">返回首页</button>
   </navigator>
 </view>

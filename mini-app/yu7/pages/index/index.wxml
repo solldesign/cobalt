@@ -1,0 +1,161 @@
+<view class="container page stack" id="top">
+  <!-- Header with quick anchors -->
+  <view class="row header">
+    <image src="{{overview.brand.logo}}" class="brand-logo" mode="widthFix" />
+    <view class="brand-name semibold">{{overview.brand.short}}</view>
+    <scroll-view class="quick-links" scroll-x enhanced show-scrollbar="false">
+      <view class="row">
+        <button class="chip" data-target="#sec-trims" bindtap="onJump">在售版本</button>
+        <button class="chip" data-target="#sec-options" bindtap="onJump">热门选配</button>
+        <button class="chip" data-target="#sec-benefits" bindtap="onJump">购车权益</button>
+        <button class="chip" data-target="#sec-highlights" bindtap="onJump">高光时刻</button>
+        <button class="chip" data-target="#sec-overview" bindtap="onJump">车型概览</button>
+      </view>
+    </scroll-view>
+  </view>
+
+  <!-- Hero -->
+  <view class="hero" id="sec-hero">
+    <image class="hero-img" src="{{overview.hero}}" mode="widthFix" />
+    <view class="hero-overlay"></view>
+    <view class="hero-text">
+      <view class="text-xl bold">{{overview.tagline}}</view>
+      <view class="text-sm text-muted">{{overview.brand.name}}</view>
+      <view class="row mt-16">
+        <button class="btn btn-primary" bindtap="goBooking">{{overview.cta.primary}}</button>
+        <button class="btn" data-target="#sec-trims" bindtap="onJump">{{overview.cta.secondary}}</button>
+      </view>
+    </view>
+  </view>
+
+  <!-- 在售版本 -->
+  <view class="section" id="sec-trims">
+    <view class="section-title">在售版本</view>
+    <scroll-view class="h-scroll" scroll-x enhanced>
+      <view class="row">
+        <block wx:for="{{trims}}" wx:key="id">
+          <view class="trim-card {{item.id == selectedTrimId ? 'selected' : ''}}" data-id="{{item.id}}" bindtap="onSelectTrim">
+            <image src="{{item.image}}" mode="widthFix" class="trim-image" />
+            <view class="mt-16 semibold">{{item.name}}</view>
+            <view class="text-sm text-primary">{{item.price}}</view>
+          </view>
+        </block>
+      </view>
+    </scroll-view>
+  </view>
+
+  <!-- 热门选配 -->
+  <view class="section" id="sec-options">
+    <view class="section-title">热门选配</view>
+    <scroll-view class="h-scroll" scroll-x enhanced>
+      <view class="row">
+        <block wx:for="{{hotOptions}}" wx:key="id">
+          <view class="option-chip {{selectedOptionsMap[item.id] ? 'on' : ''}}" data-id="{{item.id}}" bindtap="toggleOption">
+            <image src="{{item.icon}}" class="option-icon" mode="widthFix" />
+            <view class="text-sm">{{item.name}}</view>
+            <view class="text-xs text-muted">{{item.price}}</view>
+          </view>
+        </block>
+      </view>
+    </scroll-view>
+  </view>
+
+  <!-- 购车权益 -->
+  <view class="section" id="sec-benefits">
+    <view class="section-title">购车权益</view>
+    <view class="stack">
+      <block wx:for="{{benefits.items}}" wx:key="id">
+        <view class="benefit-item" data-id="{{item.id}}" bindtap="toggleBenefit">
+          <view class="row" style="justify-content: space-between;">
+            <view class="row" style="gap: 16rpx;">
+              <image src="{{item.icon}}" class="benefit-icon" mode="widthFix" />
+              <view class="semibold">{{item.title}}</view>
+            </view>
+            <view class="text-sm text-muted" wx:if="{{openBenefits[item.id]}}">收起</view>
+            <view class="text-sm text-muted" wx:else>展开</view>
+          </view>
+          <view wx:if="{{openBenefits[item.id]}}" class="text-sm text-muted mt-16">{{item.desc}}</view>
+        </view>
+      </block>
+    </view>
+  </view>
+
+  <!-- 高光时刻 -->
+  <view class="section" id="sec-highlights">
+    <view class="section-title">高光时刻</view>
+    <view class="row wrap">
+      <block wx:for="{{highlights.items}}" wx:key="id">
+        <view class="highlight">
+          <view class="text-xl bold">{{item.value}}</view>
+          <view class="text-sm">{{item.title}}</view>
+          <view class="text-xs text-muted">{{item.desc}}</view>
+        </view>
+      </block>
+    </view>
+  </view>
+
+  <!-- 车型概览 -->
+  <view class="section" id="sec-overview">
+    <view class="section-title">车型概览</view>
+    <view class="card stack">
+      <image src="{{model.hero}}" mode="widthFix" class="rounded" />
+      <view class="text-sm text-muted">当前选择：{{model.name}} · {{selectedTrimName}}</view>
+      <view class="row" style="justify-content: space-between;">
+        <view>
+          <view class="text-sm">基础售价</view>
+          <view class="semibold">{{basePriceText}}</view>
+        </view>
+        <view>
+          <view class="text-sm">选配合计</view>
+          <view class="semibold">{{optionsPriceText}}</view>
+        </view>
+        <view>
+          <view class="text-sm">预计总价</view>
+          <view class="semibold">{{totalPriceText}}</view>
+        </view>
+      </view>
+      <view class="row">
+        <button class="btn" bindtap="goBooking">预约试驾</button>
+        <button class="btn btn-primary" bindtap="goOrder">立即下订</button>
+      </view>
+    </view>
+  </view>
+
+  <!-- 工具 & 页脚 -->
+  <view class="section">
+    <view class="section-title">工具</view>
+    <view class="row">
+      <navigator url="/pages/booking/index?model={{model.id}}&trim={{selectedTrimId}}&opts={{selectedOptionsStr}}">
+        <button class="btn">预约中心</button>
+      </navigator>
+      <navigator url="/pages/order/index?model={{model.id}}&trim={{selectedTrimId}}&opts={{selectedOptionsStr}}">
+        <button class="btn">我的订单</button>
+      </navigator>
+      <navigator url="/pages/stores/index">
+        <button class="btn">查找门店</button>
+      </navigator>
+      <button class="btn" data-target="#top" bindtap="onJump">回到顶部</button>
+    </view>
+  </view>
+
+  <view style="height: 160rpx;"></view>
+
+  <!-- Fixed CTA Bar -->
+  <view class="cta-bar">
+    <view class="row" style="flex:1; gap: 12rpx;">
+      <view>
+        <view class="semibold">{{model.name}} · {{selectedTrimName}}</view>
+        <view class="text-xs text-muted" wx:if="{{selectedOptions.length}}">{{selectedOptions.length}} 项选配</view>
+        <view class="text-xs text-muted" wx:else>无选配</view>
+      </view>
+      <view style="margin-left:auto; text-align:right;">
+        <view class="semibold">{{totalPriceText}}</view>
+        <view class="text-xs text-muted">含选配</view>
+      </view>
+    </view>
+    <view class="row" style="gap: 12rpx;">
+      <button class="btn" bindtap="goBooking">试驾</button>
+      <button class="btn btn-primary" bindtap="goOrder">下订</button>
+    </view>
+  </view>
+</view>

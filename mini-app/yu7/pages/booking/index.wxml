@@ -5,13 +5,19 @@
   </view>
 
   <view class="card">
+    <view class="semibold mb-16">当前选择</view>
+    <view class="text-sm">车型：{{selection.model}} / 版本：{{selection.trim}}</view>
+    <view class="text-sm">选配：{{selection.opts.length ? selection.opts.join('、') : '无'}}</view>
+  </view>
+
+  <view class="card">
     <view class="text-sm text-muted">这里将展示实际的预约表单与可选时间段。</view>
   </view>
 
   <button class="btn btn-primary" bindtap="onConfirm">确认预约</button>
 
   <view class="row">
-    <navigator url="/pages/home/index" open-type="redirect">
+    <navigator url="/pages/index/index" open-type="redirect">
       <button class="btn btn-outline">返回首页</button>
     </navigator>
   </view>
