@@ -1,0 +1,16 @@
+{
+  "brand": { "name": "XIBOMI YU7", "short": "YU7", "logo": "assets/branding/logo.png" },
+  "tagline": "纯电智能轿跑，生而出众",
+  "hero": "assets/hero.png",
+  "cta": { "primary": "立即预约试驾", "secondary": "了解车型" },
+  "recommendedConfig": {
+    "modelId": "yu7",
+    "trimId": "long",
+    "options": ["pilot", "hud", "nappa", "wheel20"],
+    "priceSummary": {
+      "base": "￥159,900",
+      "options": "+￥22,300",
+      "total": "￥182,200"
+    }
+  }
+}

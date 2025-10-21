@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "warranty",
+      "title": "整车质保",
+      "desc": "首任车主享 5 年或 12 万公里质保",
+      "icon": "assets/benefits/warranty.png"
+    },
+    {
+      "id": "maintenance",
+      "title": "基础保养",
+      "desc": "3 年 6 次基础保养",
+      "icon": "assets/benefits/maintenance.png"
+    },
+    {
+      "id": "roadside",
+      "title": "道路救援",
+      "desc": "7x24 小时道路救援",
+      "icon": "assets/benefits/roadside.png"
+    }
+  ]
+}

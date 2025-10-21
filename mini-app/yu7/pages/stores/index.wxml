@@ -5,20 +5,16 @@
   </view>
 
   <view class="card stack">
-    <view class="row">
-      <view class="rounded bg-elevated p-16 border" style="flex:1">
-        <view class="semibold">YU7 总店</view>
-        <view class="text-sm text-muted">上海·浦东新区</view>
+    <block wx:for="{{stores}}" wx:key="id">
+      <view class="row">
+        <view class="rounded bg-elevated p-16 border" style="flex:1">
+          <view class="semibold">{{item.name}}</view>
+          <view class="text-sm text-muted">{{item.city}}·{{item.district}}</view>
+          <view class="text-xs text-muted">{{item.address}}</view>
+        </view>
+        <button class="btn" data-id="{{item.id}}" bindtap="onSetRecent">设为常用</button>
       </view>
-      <button class="btn" bindtap="onSetRecent">设为常用</button>
-    </view>
-    <view class="row">
-      <view class="rounded bg-elevated p-16 border" style="flex:1">
-        <view class="semibold">YU7 分店 A</view>
-        <view class="text-sm text-muted">北京·朝阳区</view>
-      </view>
-      <button class="btn" bindtap="onSetRecent">设为常用</button>
-    </view>
+    </block>
   </view>
 
   <navigator url="/pages/home/index" open-type="redirect">

@@ -1,0 +1,7 @@
+{
+  "items": [
+    { "id": "range", "title": "续航里程", "value": "650 km", "desc": "CLTC 综合工况" },
+    { "id": "accel", "title": "零百加速", "value": "3.9 s", "desc": "高性能版" },
+    { "id": "charge", "title": "快充", "value": "15 min", "desc": "30%→80%" }
+  ]
+}
