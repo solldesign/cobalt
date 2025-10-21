@@ -1,0 +1,7 @@
+.option-row { padding: 16rpx; background-color: #111418; }
+.icon { width: 64rpx; height: 64rpx; border-radius: 8rpx; border: 1rpx solid #242A31; background: #171A1F; }
+.name { font-size: 28rpx; font-weight: 600; }
+.desc { font-size: 24rpx; color: #A1A7AE; }
+.price { font-size: 24rpx; }
+.check { width: 36rpx; height: 36rpx; border-radius: 10rpx; border: 2rpx solid #242A31; }
+.check.on { background-color: #22C55E; border-color: #16A34A; box-shadow: 0 0 0 2rpx rgba(34,197,94,0.4) inset; }

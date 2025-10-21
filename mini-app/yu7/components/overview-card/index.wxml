@@ -1,0 +1,11 @@
+<view class="overview stack">
+  <image wx:if="{{hero}}" src="{{hero}}" mode="widthFix" class="hero"/>
+  <view class="stack">
+    <view class="title">{{brandName}}</view>
+    <view class="subtitle">{{tagline}}</view>
+  </view>
+  <view class="row">
+    <button class="btn btn-primary bold" bindtap="onPrimaryTap" wx:if="{{ctaPrimary}}">{{ctaPrimary}}</button>
+    <button class="btn" bindtap="onSecondaryTap" wx:if="{{ctaSecondary}}">{{ctaSecondary}}</button>
+  </view>
+</view>

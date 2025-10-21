@@ -1,0 +1,13 @@
+.banner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16rpx; padding: 20rpx 24rpx; border-radius: 14rpx; border: 1rpx solid #242A31;
+  background-color: #171A1F; color: #E5E7EB;
+}
+.banner.info { border-color: #242A31; }
+.banner.success { border-color: #16A34A; background-color: #0f2517; }
+.banner.warning { border-color: #F59E0B; background-color: #261b09; }
+.banner.danger { border-color: #EF4444; background-color: #2a0f12; }
+.msg { flex: 1; font-size: 26rpx; }
+.actions { display: flex; align-items: center; gap: 12rpx; }
+.close { color: #A1A7AE; font-size: 32rpx; line-height: 1; padding: 0 8rpx; }
+.close:active { opacity: 0.8; }

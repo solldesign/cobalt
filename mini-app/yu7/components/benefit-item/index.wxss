@@ -1,0 +1,4 @@
+.benefit { padding: 12rpx 8rpx; }
+.icon { width: 56rpx; height: 56rpx; border-radius: 8rpx; border: 1rpx solid #242A31; background: #171A1F; }
+.title { font-size: 26rpx; font-weight: 600; }
+.desc { font-size: 24rpx; color: #A1A7AE; }

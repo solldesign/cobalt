@@ -1,0 +1,9 @@
+<scroll-view scroll-x class="tabs" enable-flex="true">
+  <view class="tabs-inner">
+    <block wx:for="{{tabs}}" wx:key="id">
+      <view class="tab {{index === activeIndex ? 'active' : ''}}" data-index="{{index}}" bindtap="onTap">
+        <text>{{item.label || item.name}}</text>
+      </view>
+    </block>
+  </view>
+</scroll-view>

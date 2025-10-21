@@ -1,0 +1,7 @@
+<view wx:if="{{visible}}" class="banner {{type}}">
+  <view class="msg">{{text}}</view>
+  <view class="actions">
+    <slot name="actions"></slot>
+    <text wx:if="{{closable}}" class="close" bindtap="onClose">×</text>
+  </view>
+</view>

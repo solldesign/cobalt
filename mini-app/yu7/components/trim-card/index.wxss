@@ -1,0 +1,6 @@
+.trim-card { cursor: pointer; }
+.trim-card.selected { border-color: #22C55E; box-shadow: 0 0 0 2rpx rgba(34,197,94,0.4) inset; }
+.trim-card.disabled { opacity: 0.6; }
+.title { font-size: 30rpx; font-weight: 600; }
+.subtitle { font-size: 24rpx; color: #A1A7AE; margin-top: 4rpx; }
+.price { font-size: 30rpx; font-weight: 700; }

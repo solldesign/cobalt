@@ -1,0 +1,4 @@
+.name { font-size: 30rpx; font-weight: 700; }
+.addr { font-size: 24rpx; }
+.distance { font-size: 24rpx; color: #22C55E; }
+.row { gap: 16rpx; }
