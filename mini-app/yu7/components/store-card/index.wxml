@@ -1,0 +1,18 @@
+<view class="store card">
+  <view class="row" style="justify-content: space-between; align-items: flex-start;">
+    <view class="stack" style="gap:6rpx;">
+      <view class="name">{{name}}</view>
+      <view class="addr text-muted">{{city}}{{district}} · {{address}}</view>
+      <view wx:if="{{phone}}" class="text-muted">电话：{{phone}}</view>
+      <view wx:if="{{hours}}" class="text-muted">营业时间：{{hours}}</view>
+    </view>
+    <view class="stack" style="align-items: flex-end; gap: 10rpx;">
+      <view wx:if="{{distanceText}}" class="distance">{{distanceText}}</view>
+      <button class="btn btn-outline text-sm" bindtap="onSetRecent">设为常用</button>
+    </view>
+  </view>
+  <view class="row" style="margin-top: 16rpx;">
+    <button class="btn text-sm" bindtap="onNavigate">导航</button>
+    <button wx:if="{{phone}}" class="btn text-sm" bindtap="onCall">拨打电话</button>
+  </view>
+</view>

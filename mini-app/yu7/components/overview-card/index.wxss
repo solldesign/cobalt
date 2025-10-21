@@ -1,0 +1,4 @@
+.overview .hero { width: 100%; border-radius: 16rpx; }
+.title { font-size: 32rpx; font-weight: 700; }
+.subtitle { font-size: 26rpx; color: #A1A7AE; }
+.row { gap: 16rpx; }

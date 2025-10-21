@@ -1,0 +1,7 @@
+<view class="highlight card center">
+  <view class="stack center" style="gap:4rpx;">
+    <view class="value">{{value}}</view>
+    <view class="title">{{title}}</view>
+    <view wx:if="{{desc}}" class="desc">{{desc}}</view>
+  </view>
+</view>

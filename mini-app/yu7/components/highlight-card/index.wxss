@@ -1,0 +1,4 @@
+.highlight { width: 100%; }
+.value { font-size: 36rpx; font-weight: 700; color: #22C55E; }
+.title { font-size: 26rpx; color: #E5E7EB; }
+.desc { font-size: 24rpx; color: #A1A7AE; }

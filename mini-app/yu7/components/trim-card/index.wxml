@@ -1,0 +1,9 @@
+<view class="trim-card card {{selected ? 'selected' : ''}} {{disabled ? 'disabled' : ''}}" bindtap="onTap">
+  <view class="row" style="justify-content: space-between;">
+    <view>
+      <view class="title">{{title}}</view>
+      <view wx:if="{{subtitle}}" class="subtitle">{{subtitle}}</view>
+    </view>
+    <view class="price text-primary">{{displayPrice}}</view>
+  </view>
+</view>

@@ -1,0 +1,7 @@
+<view class="benefit row">
+  <image class="icon" src="{{icon}}" mode="aspectFill" />
+  <view class="stack" style="gap:4rpx;">
+    <view class="title">{{title}}</view>
+    <view class="desc">{{desc}}</view>
+  </view>
+</view>

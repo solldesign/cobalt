@@ -1,0 +1,6 @@
+<view class="cta-bar {{fixed ? 'fixed' : ''}}">
+  <view class="cta-inner">
+    <button class="btn btn-outline" bindtap="onSecondaryTap" wx:if="{{secondaryText}}">{{secondaryText}}</button>
+    <button class="btn btn-primary bold" bindtap="onPrimaryTap" disabled="{{primaryDisabled}}">{{primaryText}}</button>
+  </view>
+</view>
