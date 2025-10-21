@@ -4,6 +4,8 @@
     <view class="card-subtitle">一站式预约与门店服务</view>
   </view>
 
+  <image wx:if="{{overview}}" src="{{overview.hero}}" mode="widthFix" style="width:100%;border-radius:16rpx" />
+
   <view class="stack">
     <navigator url="/pages/booking/index" open-type="navigate">
       <button class="btn btn-primary bold text-base">立即预约</button>

@@ -1,0 +1,32 @@
+{
+  "models": [
+    {
+      "id": "yu7",
+      "name": "YU7",
+      "hero": "assets/hero.png",
+      "trims": [
+        {
+          "id": "standard",
+          "name": "标准版",
+          "msrp": 129900,
+          "price": "￥129,900",
+          "image": "assets/trims/standard.png"
+        },
+        {
+          "id": "long",
+          "name": "长续航版",
+          "msrp": 159900,
+          "price": "￥159,900",
+          "image": "assets/trims/long-range.png"
+        },
+        {
+          "id": "performance",
+          "name": "高性能版",
+          "msrp": 189900,
+          "price": "￥189,900",
+          "image": "assets/trims/performance.png"
+        }
+      ]
+    }
+  ]
+}

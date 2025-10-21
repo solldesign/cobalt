@@ -1,8 +1,10 @@
 const app = getApp();
+const constants = require('../../data/constants.js');
 
 Page({
   data: {
-    order: null
+    order: null,
+    recommended: constants?.RECOMMENDED_CONFIG || null
   },
   onShow() {
     try {

@@ -1,0 +1,64 @@
+{
+  "categories": [
+    {
+      "id": "interior",
+      "name": "内饰",
+      "items": [
+        {
+          "id": "nappa",
+          "name": "Nappa 真皮座椅",
+          "priceValue": 3000,
+          "price": "￥3,000",
+          "icon": "assets/options/interior-nappa.png"
+        },
+        {
+          "id": "ambient",
+          "name": "64 色氛围灯",
+          "priceValue": 1200,
+          "price": "￥1,200",
+          "icon": "assets/options/interior-ambient.png"
+        }
+      ]
+    },
+    {
+      "id": "exterior",
+      "name": "外观",
+      "items": [
+        {
+          "id": "wheel20",
+          "name": "20 寸运动轮毂",
+          "priceValue": 6800,
+          "price": "￥6,800",
+          "icon": "assets/options/exterior-wheels-20.png"
+        },
+        {
+          "id": "color-pearl",
+          "name": "珠光白车漆",
+          "priceValue": 2000,
+          "price": "￥2,000",
+          "icon": "assets/options/exterior-color-pearl.png"
+        }
+      ]
+    },
+    {
+      "id": "smart",
+      "name": "智能",
+      "items": [
+        {
+          "id": "pilot",
+          "name": "智能驾驶辅助包",
+          "priceValue": 12000,
+          "price": "￥12,000",
+          "icon": "assets/options/smart-pilot.png"
+        },
+        {
+          "id": "hud",
+          "name": "AR-HUD 抬头显示",
+          "priceValue": 4500,
+          "price": "￥4,500",
+          "icon": "assets/options/smart-hud.png"
+        }
+      ]
+    }
+  ]
+}
